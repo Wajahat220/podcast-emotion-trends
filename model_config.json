@@ -1,0 +1,7 @@
+{
+  "encoder": "FacebookAI/xlm-roberta-base",
+  "encoder_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "max_tokens": 128,
+  "pooling": "attention_mask_mean",
+  "labels": ["sad", "happy", "disgust", "surprise", "fear", "anger", "contempt", "sarcastic", "neutral", "excited", "sympathetic", "hopeful"]
+}
